@@ -1,0 +1,46 @@
+Here is a structure of a database. 
+I want you to write a script, which checks the subscription_expiry_date of the school in the lawyers table. 
+And the if the date is less than 6 months, I want to delete the folder of this school both from my Oracle cloud storage
+as well as the local server machine. Before that I want you to give me the list of all such schools, 
+so that I can get it approved from my team, before deleting. I have sopened this chat from this project, 
+so that you can use the code from this project of Oracle cloud folder handling. 
+But I want you to make a seperate folder outside this project and write down the code in that folder.
+
+24/04/2026
+I have this "eschools" bucket inside the Oracle cloud Storage, the details of connecting to which are given in the env variables below:
+
+I want you to keep the data inside the .env file for the new project like below:
+user=ocid1.user.oc1..aaaaaaaawukmhg34wnltt2vslqihpxxylxcyqiga2le42ee2fsqnedheripq
+fingerprint=ae:3a:da:18:95:5c:32:4e:2e:f0:f8:b3:11:b7:65:ae
+tenancy=ocid1.tenancy.oc1..aaaaaaaal7ejl35geqclrifvifn6ftbc7vo5tiymakp4lbfwqwmuo2ei3mla
+region=ap-mumbai-1
+key_file=eschool_prod-2025-10-04T12_04_39.836Z.pem
+namespace=bm7snyherdcc
+
+SCS_TRCATCH_TYM=1
+SCS_CONN_TRCATCH_TYM=500
+SCS_CONN_TRCATCH_SLPSEC=10
+
+SCS_DBHOST=192.168.10.45
+SCS_DBNAME=eschool_crm_prod
+SCS_DBUSER=root
+SCS_DBPASS=console123
+SCS_DBPORT=3306
+
+PDF_2_TXT_API_ENDPOINT = http://192.168.10.196:8080/api/transformer
+SCS_RECIPIENT = 'tejashri.dhanuka@mrsoftwares.in'
+SCS_AZURE_CONNECTION_STRING='DefaultEndpointsProtocol=https;AccountName=mrsdev;AccountKey=Reto8yml/YftXdIZN3rdMQcP8BBvCa0Fg46TWmcK+oWyVlRHW/E/0WAURVfl+m1brd8srjQGhL0p/Z/DXrlNlg=='
+SCS_AZURE_CONTAINER=eschools
+SCS_AZURE_FILEPATH_BASEURL=https://mrsdev.blob.core.windows.net
+
+SCS_DEBUG=1
+SCS_SECRET_KEY='django-insecure-$07f5z-kgh*dcj46qx%_sy-xf(s1=+*slz+w&6y+=wsy$h2=rw'
+
+eschool_prod-2025-10-04T12_04_39.836Z.pem is kept in the folder- "D:\TJ work\Clean storage data"
+
+I have attached a csv file. I want you to delete all the folders from the eschools bucket having column_name "bucket_name" and where "To be delete" is yes and "bucket_name" is not null
+
+
+
+
+

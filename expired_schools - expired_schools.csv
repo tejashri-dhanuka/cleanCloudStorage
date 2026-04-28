@@ -1,0 +1,240 @@
+S_ID,S_Name,subexp,database_name,bucket_name,To be deleted
+67213,"Contai Public SCHOOL, West Bengal",2025-12-15,e_mycps_db,mycps.eschoolapp.in,yes
+81889,P.S Presidency School,2025-11-29,e_presidency_db,presidency.eschoolapp.in,yes
+83409,Jaihind Public School ,2025-11-03,e_jaihind_db,jaihind.eschoolapp.in,yes
+65411,Shivam College of Education,2025-10-31,e_shivamcollege_db,shivamcollegdb.eschoolapp.in,yes
+68180,TreeHouseOnline.in,2025-10-15,e_thonline_db,thonlindb.eschoolapp.in,NO
+69562,"Devnandan Inter College, Vrikshapatti
+",2025-09-10,e_dnic_db,dnic.eschoolapp.in,NO
+15676,"Sagar Motors, Indore",2025-08-30,e_sagarmotors_db,sagarmotors.eschoolapp.in,yes
+83359,Hydrogen MEP,2025-08-08,e_hydrogenmep_db,hydrogenmep.eschoolapp.in,yes
+9598,La Blossoms School,2025-07-17,e_lablossoms_db,lablossoms.eschoolapp.in,yes
+83348,"The Study, Delhi",2025-07-09,e_thestudy_db,thestudy.eschoolapp.in,yes
+69216,"Bishmizzine High School, Lebanon",2025-07-07,e_bhs_db,bhs.eschoolapp.in,NO
+65690,The Crescent School,2025-07-01,e_crescent_db,crescent.eschoolapp.in,NO
+74083,Bio metric configuration,2025-07-01,e_bio_db,bio.eschoolapp.in,yes
+81908,"The Crescent School, Main Branch",2025-07-01,e_mbcrescent_db,mbcrescent.eschoolapp.in,NO
+83228,Education Park Public School ,2025-06-19,e_epps_db,epps.eschoolapp.in,yes
+68096,P. S. KHUBBA CBSE SCHOOL,2025-06-12,e_pskhubba_db,pskhubba.eschoolapp.in,yes
+65151,Vasavi public school ,2025-06-03,e_vasavi_db,vasavi.eschoolapp.in,yes
+82608,The Desert public School,2025-05-28,e_dpskanod_db,dpskanod.eschoolapp.in,yes
+81540,Pragya International School,2025-04-21,e_pis_db,pis.eschoolapp.in,NO
+65351,Gurukul Academy School,2025-04-03,e_gurukul_db,gurukul.eschoolapp.in,yes
+68733,GOLDEN VALLEY H.S. SCHOOL,2025-03-28,e_goldenvalley_db,goldenvalley.eschoolapp.in,NO
+83061,Chirkunpada praimary school,2025-03-28,e_cpps_db,cpps.eschoolapp.in,yes
+76009,"Royal Public School, CHURHAT, SIDHI",2025-03-22,e_royalschool_db,royalschool.eschoolapp.in,yes
+68402,Gurukul International School,2025-03-18,e_gis_db,gis.eschoolapp.in,yes
+83368,Lohia Group,2025-02-15,e_lohiagroup_db,lohiagroup.eschoolapp.in,yes
+2488,Prabhu Dayal Vidyalaya,2024-12-24,e_pdv_db,pdv.eschoolapp.in,yes
+82225,Samrat Ashok College 1,2024-12-16,e_samrat_db,samrat.eschoolapp.in,yes
+68741,Rani Bhabani Vidyaniketan,2024-11-10,e_ranibhabani_db,ranibhabani.eschoolapp.in,yes
+502,Shivam Public School Dhakar Road 1,2024-11-09,e_shivam1_db,shivam1.eschoolapp.in,yes
+503,Shivam Global School,2024-10-31,e_sgskhurja_db,sgskhurja.eschoolapp.in,yes
+67457,Third Millennium Public School ,2024-10-02,e_tmpsn_db,tmpsn.eschoolapp.in,yes
+81686,Global Champs English Medium Pre School,2024-08-31,e_gconline_db,gconlindb.eschoolapp.in,yes
+65439,AadharShila Inventive Global School,2024-08-28,e_aigs_db,aigs.eschoolapp.in,yes
+82179,Achievers International School,2024-07-29,e_ais_db,ais.eschoolapp.in,yes
+66289,Lotus international school,2024-07-06,e_lis_db,lis.eschoolapp.in,yes
+65196,Moms Pride Play School,2024-07-04,e_momspride_db,momspriddb.eschoolapp.in,yes
+7632,Billabong High International School,2024-06-30,e_bhis_db,bhis.eschoolapp.in,yes
+81709,TreeHouse Nepal,2024-06-10,e_thnepal_db,thnepal.eschoolapp.in,yes
+70115,Tagore Central Academy,2024-06-09,e_tca_db,tca.eschoolapp.in,yes
+82025,rani bhabani international school,2024-05-20,e_rbis_db,rbis.eschoolapp.in,yes
+65321,Lokmanya Tilak Science And Commerce College,2024-05-16,e_loticollege_db,loticollegdb.eschoolapp.in,yes
+76500,THE NORWOOD SCHOOL,2024-05-09,e_norwood_db,norwood.eschoolapp.in,yes
+82250,Sacrarium Public School,2024-04-19,e_spsr_db,spsr.eschoolapp.in,yes
+68345,Nandi International School,2024-04-08,e_nandi_db,nandi.eschoolapp.in,yes
+67520,Smart Kids Creations,2024-03-24,e_skc_db,skc.eschoolapp.in,yes
+81962,Edu Pharma,2024-02-22,e_edupharma_db,edupharma.eschoolapp.in,yes
+81778,Seth Anandram Jaipuria School Mirzapur,2023-10-20,e_sajsm_db,sajsm.eschoolapp.in,yes
+75278,Swami Vivekanand Govt Model School,2023-09-21,e_svgms_db,svgms.eschoolapp.in,yes
+67044,Arya Veer Academy,2023-08-10,e_aryaveer_db,aryaveer.eschoolapp.in,yes
+69576,Cambridge Convent School Bikaner,2023-07-31,e_ccs_db,ccs.eschoolapp.in,yes
+67375,"Life Vision Academy, Lalitpur",2023-07-14,e_lifevision_db,lifevision.eschoolapp.in,yes
+68061,Mount Valley International school,2023-07-12,e_mountvalley_db,mountvalley.eschoolapp.in,yes
+81670,Sridhars Medical Academy,2023-07-05,e_sridhar_db,sridhar.eschoolapp.in,yes
+65010,St. Michaels Primary School,2023-07-01,e_smps_db,smps.eschoolapp.in,yes
+66151,SARASWATI,2023-07-01,e_saraswati_db,saraswati.eschoolapp.in,yes
+81745,Swami Vivekanand and Rameshwar School,2023-06-18,e_svvb_db,svvb.eschoolapp.in,yes
+69428,AJM English School,2023-05-24,e_ajm_db,ajm.eschoolapp.in,yes
+66267,Scholars International School,2023-05-06,e_scholars_db,scholars.eschoolapp.in,yes
+81921,Morning Glory Educational Charitable Society,2023-04-30,e_mgphs_db,mgphs.eschoolapp.in,yes
+66102,St. Michaels School,2023-04-12,e_sms_db,sms.eschoolapp.in,yes
+67145,BERRY GLOBAL DISCOVERY SCHOOL,2023-04-07,e_bgds_db,bgds.eschoolapp.in,yes
+81747,RIMT University,2023-04-07,e_rimt_db,rimt.eschoolapp.in,yes
+52,The HoneyBees Public School,2023-04-06,e_hbps_bidar,hbpsbidar.eschoolapp.in,yes
+65748,Twinkling Star School,2023-03-31,e_twinkling1_db,twinkling1.eschoolapp.in,yes
+65258,The Royal International School,2023-03-30,e_royal_db,royal.eschoolapp.in,yes
+74175,NEW ANGEL HIGHER SECONDARY SCHOOL,2023-02-18,e_napsknagar_db,napsknagar.eschoolapp.in,yes
+81724,Dev Corporation,2023-02-03,\N,\N,yes
+68020,Achievers Hub Dharamshala,2023-01-21,e_achievers_db,achievers.eschoolapp.in,yes
+81509,Dev Enterprises,2022-12-17,\N,\N,yes
+67952,Red Rose Play School,2022-12-08,e_redrose_db,redrosdb.eschoolapp.in,yes
+65350,Bharat International Public School,2022-10-17,e_bips_db,bips.eschoolapp.in,yes
+421,SSK Public School,2022-09-16,e_ssk_db,ssk.eschoolapp.in,yes
+69764,BRAHMA BABA TECHNO SCHOOL,2022-09-16,e_brahma_db,brahma.eschoolapp.in,yes
+80878,www.schoolkitsonline.in,2022-08-17,\N,\N,yes
+67986,Brilliant Public School,2022-07-23,e_brilliant_db,brilliant.eschoolapp.in,yes
+67674,Gurukul Vidyalaya School,2022-07-16,e_guruvidhya_db,guruvidhya.eschoolapp.in,yes
+61,Kalidas Rishinagar,2022-06-10,\N,\N,yes
+68650,"Chaitanya Gurukul,Chikhli ",2022-05-31,e_chaitanya_db,chaitanya.eschoolapp.in,yes
+78190,Geeta International Public School,2022-04-29,e_gips_db,gips.eschoolapp.in,yes
+75507,"Times Gurukul, Jagatsinghpur",2022-04-21,e_times_db,times.eschoolapp.in,yes
+65250,Tapovan International Play School,2022-04-19,e_tips_db,tips.eschoolapp.in,yes
+67838,Dewan Global SCHOOL Kids,2022-04-12,e_dgskids_db,dgskids.eschoolapp.in,yes
+68311,MAXX International School,2022-03-01,e_maxx_db,maxx.eschoolapp.in,yes
+68640,Limra School,2021-11-10,e_limra_db,limra.eschoolapp.in,yes
+10593,Dunes Academy,2021-10-20,e_dunes_db,dunes.eschoolapp.in,yes
+69877,Shri Bajrang College of Pharmacy Shiksha Samity,2021-10-08,e_bajrang_db,bajrang.eschoolapp.in,yes
+80792,Hitekani Primary School,2021-10-07,e_hitekani_db,hitekani.eschoolapp.in,yes
+69756,Sunny Convent Public School,2021-09-14,e_sunny_db,sunny.eschoolapp.in,yes
+68879,New Light Public School,2021-09-01,e_newlight_db,newlight.eschoolapp.in,yes
+80158,SR Public School,2021-09-01,e_srps_db,srps.eschoolapp.in,yes
+80879,St. Josephs Convent School,2021-08-12,e_stjosephklb_db,stjosephklb.eschoolapp.in,yes
+81511,Divine Public School,2021-08-07,e_dpsbichhia_db,dpsbichhia.eschoolapp.in,yes
+75586,Sun Valley International School,2021-08-02,e_sunvalley_db,sunvalley.eschoolapp.in,yes
+80783,Newlight Education Centre,2021-07-16,e_nlec_db,nlec.eschoolapp.in,yes
+80892,"Royal School, Krishnapuram",2021-07-09,e_royaltvl_db,royaltvl.eschoolapp.in,yes
+68685,GVJ International School,2021-06-23,e_gvj_db,gvj.eschoolapp.in,yes
+65271,Bodhivruksha School,2021-06-19,e_bodhi_db,bodhi.eschoolapp.in,yes
+66970,GRACE ACADEMY,2021-06-06,e_graceacademy_db,graceacademy.eschoolapp.in,yes
+10258,SANSKRITI THE SCHOOL,2021-06-01,e_sts_db,sts.eschoolapp.in,yes
+65387,Academic Global School,2021-05-29,e_ahps_db,ahps.eschoolapp.in,yes
+67256,Eastern Residential Public School,2021-05-09,e_eastern_db,eastern.eschoolapp.in,yes
+76003,Sankalp Convent School,2021-05-06,e_sankalp_db,sankalp.eschoolapp.in,yes
+65193,"CHHATRAPATI RAJE SAMBHAJI SCHOOL, GOVANDI",2021-05-03,e_crss_db,crss.eschoolapp.in,yes
+394,RNF Kedo Branch,2021-04-30,e_rn1_db,rn1.eschoolapp.in,yes
+493,RNF Sundernagar Branch,2021-04-30,e_rn2_db,rn2.eschoolapp.in,yes
+78890,Cambridge School Yadgir,2021-04-26,e_csy_db,csy.eschoolapp.in,yes
+75574,LOTUS PUBLIC SCHOOL ,2021-04-15,e_lps_db,lps.eschoolapp.in,yes
+77181,Vardaan Play School,2021-04-10,e_vardaan_db,vardaan.eschoolapp.in,yes
+65336,Gems Academia,2021-03-31,e_gems_db,gems.eschoolapp.in,yes
+66472,Empower Public School,2021-03-28,e_empower_db,empower.eschoolapp.in,yes
+75356,Noon Public High School,2021-03-17,e_nphs_db,nphs.eschoolapp.in,yes
+68178,"Bachpan and Seven Star Convent School,Maulasar",2021-03-12,e_bachpan_db,bachpan.eschoolapp.in,yes
+65201,"Angel High School, Pune",2021-03-06,e_angel_db,angel.eschoolapp.in,yes
+67793,Sai School of Education,2021-03-05,e_sse_db,ssdb.eschoolapp.in,yes
+75028,Jnana Mudra Public School,2021-03-05,e_jmps_db,jmps.eschoolapp.in,yes
+67095,"Vishwa Bharathi Arts and Science College, Tamil Nadu",2021-03-01,e_vishwa_db,vishwa.eschoolapp.in,yes
+501,Delhi Public School Khurja,2021-02-10,e_dps_db,dps.eschoolapp.in,yes
+69809,Archimedes International School,2021-01-30,e_Archimedes_db,Archimedes.eschoolapp.in,yes
+69664,Unique International Academy,2021-01-21,e_uia_db,uia.eschoolapp.in,yes
+67637,Tree House Play School,2020-12-31,e_thps_db,thps.eschoolapp.in,NO
+70156,Little Rose English school,2020-12-07,e_lresbasar_db,lresbasar.eschoolapp.in,yes
+67131,Greenland Academy,2020-11-17,e_gla_db,gla.eschoolapp.in,yes
+67175,LITTLE WORLD INTERNATIONAL SCHOOL,2020-11-16,e_littleworld_db,littleworld.eschoolapp.in,yes
+69182,G NEXT MODEL SCHOOL ,2020-11-15,e_gnext_db,gnext.eschoolapp.in,yes
+69724,Hibiscus English boarding school,2020-11-08,e_hibiscus_db,hibiscus.eschoolapp.in,yes
+80920,"CHANAKYA EDUCATION GROUP, JHARELI",2020-11-08,e_chanakya_db,chanakya.eschoolapp.in,yes
+425,"B.R.D.M. School, Haryana",2020-10-30,e_brdm_db,brdm.eschoolapp.in,yes
+67052,Kaung Myat Private High School,2020-10-20,e_kmphs_db,kmphs.eschoolapp.in,yes
+65241,Avanti school of Excellence,2020-09-19,e_avanti_db,avanti.eschoolapp.in,yes
+66506,Global Sainik Academy,2020-09-13,e_global_db,global.eschoolapp.in,yes
+8121,AADHARSHILA ACADEMY,2020-09-07,e_aadharshila_db,aadharshila.eschoolapp.in,yes
+69610,Best PU college,2020-08-26,e_best_db,best.eschoolapp.in,yes
+279,OSEM Preschool School,2020-08-01,e_osemj_db,osemj.eschoolapp.in,yes
+282,"OM Shanti English Medium School CBSE Board, Sanala Road",2020-08-01,e_osem_db,osem.eschoolapp.in,yes
+3264,"OSEM Gujarat Board School, Sardar Baug",2020-08-01,e_oseme_db,osemdb.eschoolapp.in,yes
+65255,"New Om Shanti Vidhyalaya, Gujarat Board",2020-08-01,e_osemg_db,osemg.eschoolapp.in,yes
+65256,Masum School Gujarat,2020-08-01,e_osemm_db,osemm.eschoolapp.in,yes
+69572,Life International Christian Academy,2020-08-01,e_lica_db,lica.eschoolapp.in,yes
+65289,Stars Planet School,2020-07-31,e_starplanet_db,starplanet.eschoolapp.in,yes
+68740,Dwarka Prasad Shanti Devi Public School,2020-07-24,e_dpsd_db,dpsd.eschoolapp.in,yes
+68749,Creative Corner Pre School,2020-07-12,e_ccps_db,ccps.eschoolapp.in,yes
+64808,GURUKUL The Real English Medium School,2020-07-05,e_gurukulsdw_db,gurukulsdw.eschoolapp.in,yes
+65155,B.p.children Public School CBSE school,2020-07-01,e_bpcps_db,bpcps.eschoolapp.in,yes
+68361,Sanskriti Public School,2020-06-22,e_sanskriti_db,sanskriti.eschoolapp.in,yes
+68950,Ashram High School,2020-06-20,e_ashram_db,ashram.eschoolapp.in,yes
+69474,Shree Saraswati English Boarding school,2020-06-19,e_sseb_db,sseb.eschoolapp.in,yes
+68366,"Arqam English School, Maharashtra.",2020-06-18,e_arqam_db,arqam.eschoolapp.in,yes
+289,KB Ayodhya Nagar,2020-06-17,e_kbanb_db,kbanb.eschoolapp.in,yes
+290,KB Dream City,2020-06-17,e_kbdcb_db,kbdcb.eschoolapp.in,yes
+66143,Kidzberry Public School,2020-06-17,e_kbps_db,kbps.eschoolapp.in,yes
+76446,Institut Freddy Atallah ,2020-06-12,e_ifa_db,ifa.eschoolapp.in,yes
+68241,Sir Issac Newton School,2020-06-10,e_sins_db,sins.eschoolapp.in,yes
+65206,"Young Master Minds School, Kamareddy",2020-06-03,e_ymm_db,ymm.eschoolapp.in,yes
+66871,"JSS Gurukul, Ahmednagar",2020-05-29,e_jssgurukul_db,jssgurukul.eschoolapp.in,yes
+68398,Baba Aapo Aap Guru Nanak Public School,2020-05-27,e_baags_db,baags.eschoolapp.in,yes
+68806,"Embesow Matric Higher Secondary School, Tamil Nadu",2020-05-27,e_embesow_db,embesow.eschoolapp.in,yes
+66172,Vidya Vihar Vidyalaya,2020-05-26,e_vidya_db,vidya.eschoolapp.in,yes
+68664,Shan-E-Sleeba Vidhya Mandir,2020-05-24,e_shan_db,shan.eschoolapp.in,yes
+68777,"Lions Convent Higher Secondary School, Sendhwa",2020-05-23,e_lionsendhwa_db,lionsendhwa.eschoolapp.in,yes
+68713,SHREE SAHJANAND VIDHYALAY,2020-05-17,e_SAHJANAND_db,SAHJANAND.eschoolapp.in,yes
+68585,Rose Public School,2020-05-14,e_rose_db,rosdb.eschoolapp.in,yes
+68746,ANNS COLLEGE,2020-05-13,e_annscollege_db,annscollegdb.eschoolapp.in,yes
+65267,Horizons - The School,2020-05-10,e_lpcrossing_db,lpcrossing.eschoolapp.in,yes
+68053,The Mount School,2020-05-01,e_mount_db,mount.eschoolapp.in,yes
+68379,"Bachpan and Seven Star convent School,Khunkhuna station",2020-04-30,e_bachpank_db,bachpank.eschoolapp.in,yes
+68271,Ucmas Kulhudhuffushi,2020-04-24,e_ucmas_db,ucmas.eschoolapp.in,yes
+66445,Dream India Public School,2020-04-16,e_dips_db,dips.eschoolapp.in,yes
+283,THE GRAMODAYA INTERNATIONAL COLLEGE,2020-04-15,e_gramodaya_db,gramodaya.eschoolapp.in,yes
+65252,"Jindal Public School, Sohna",2020-04-14,e_jindal_db,jindal.eschoolapp.in,yes
+68252,Star Hybrid School,2020-04-05,e_starhybrid_db,starhybrid.eschoolapp.in,yes
+65262,St Maryam Jr.,2020-04-01,e_stmaryamjr_db,stmaryamjr.eschoolapp.in,yes
+68349,GLOBAL MONTESSORI HOUSE,2020-04-01,e_gmh_db,gmh.eschoolapp.in,yes
+395,Maharana Pratap Public School,2020-03-31,e_mpps_db,mpps.eschoolapp.in,yes
+65394,"Garnet Adharsheela Play School, Ghaziabad",2020-03-31,e_garnet_db,garnet.eschoolapp.in,yes
+65817,The New Heights Academy,2020-03-31,e_tnha_db,tnha.eschoolapp.in,yes
+68381,KLM International school ,2020-03-28,e_klm_db,klm.eschoolapp.in,yes
+68273,Crown Public School,2020-03-06,e_crown_db,crown.eschoolapp.in,yes
+74889,Emerald,2020-02-15,e_emerald_db,emerald.eschoolapp.in,yes
+67172,"Little Champ School, Beawar, Rajasthan",2020-02-12,e_littlechamp_db,littlechamp.eschoolapp.in,yes
+64941,"Sant Sunder Singh Sen Sec School, Ludhiana",2020-01-28,e_stsunder_db,stsunder.eschoolapp.in,yes
+66995,Twinkle Bell Pre School,2020-01-02,e_twinklebell_db,twinklebell.eschoolapp.in,yes
+70039,KD CONVENT SCHOOL,2019-12-15,e_kdcs_db,kdcs.eschoolapp.in,yes
+70024,Enlighten Public School,2019-12-03,e_eps_db,eps.eschoolapp.in,yes
+67217,"Braeside School,Otty, Tamil Nadu",2019-11-13,e_braeside_db,braesiddb.eschoolapp.in,yes
+65354,"Gemford World School, Manjeri,Malappuram",2019-09-18,e_gemford_db,gemford.eschoolapp.in,yes
+66552,Mehr Chand Polytechnic College,2019-08-18,e_mehr_db,mehr.eschoolapp.in,yes
+65447,Millennium Dream International School,2019-07-30,e_mdi_db,mdi.eschoolapp.in,yes
+8337,Shinde International School,2019-06-13,e_shinde_db,shinddb.eschoolapp.in,yes
+65243,"Ivy International Preschool, Maharashtra",2019-06-10,e_ivy_db,ivy.eschoolapp.in,yes
+68396,Bright Line Education School,2019-05-09,e_ble_db,bldb.eschoolapp.in,yes
+65281,Chota Champs Valley School,2019-05-05,e_champs_db,champs.eschoolapp.in,yes
+66158,The Nobel School,2019-04-25,e_nobel_db,nobel.eschoolapp.in,yes
+66134,P.P. Savani School ,2019-04-07,e_ppss_db,ppss.eschoolapp.in,yes
+65216,"Dev Academy, Jhansi",2019-04-01,e_dev_db,dev.eschoolapp.in,yes
+65438,imam international school,2019-03-20,e_imam_db,imam.eschoolapp.in,yes
+65192,"Carmel High School, Thane",2019-03-07,e_carmel_db,carmel.eschoolapp.in,yes
+65679,Oxford School,2019-02-27,e_oxford_db,oxford.eschoolapp.in,yes
+65488,Mickey Minie School,2019-02-15,e_mickeyminie_db,mickeyminidb.eschoolapp.in,yes
+66013,Adarsh Bal Vidyalaya Sr. Sec. School,2019-02-13,e_abv_db,abv.eschoolapp.in,yes
+66885,Shaurya public School,2018-12-05,e_shaurya_db,shaurya.eschoolapp.in,yes
+65093,"Sardar Patel Innovative School,Indore",2018-11-18,e_spis_db,spis.eschoolapp.in,yes
+66558,LIONS SWAMY VIVEKANANDA COMPOSITE ENGLISH MEDIUM HIGH SCHOOL,2018-10-10,\N,\N,yes
+65376,Musab High School,2018-09-01,\N,\N,yes
+7675,National Public School,2018-08-08,\N,\N,yes
+65330,Mothers Love School,2018-08-08,\N,\N,yes
+65339,Ninad CPA,2018-07-24,\N,\N,yes
+65305,MRS Shri Krishna Pranami School,2018-07-05,\N,\N,yes
+65310,Oil Valley School dead,2018-07-04,\N,\N,yes
+65302,"Ujjain Engineering College, Ujjain",2018-06-27,\N,\N,yes
+65223,The Spectrum Kids Pre School,2018-06-22,\N,\N,yes
+65301,Queen Mary Public School,2018-06-22,\N,\N,yes
+65327,Infant Jesus EMH school,2018-06-22,\N,\N,yes
+65337,Holy Family Sunday School,2018-06-22,\N,\N,yes
+420,KB Awadhpuri,2018-06-17,\N,\N,yes
+281,SIT public School,2018-06-13,demo_db,demo.eschoolapp.in,NO
+65292,Smart Kids Pre School and Child-care,2018-06-11,\N,\N,yes
+10670,CAMBRIDGE PUBLIC SCHOOL,2018-05-21,\N,\N,yes
+285,Swan Junior Schools,2018-05-20,\N,\N,yes
+286,Srinivasa Concept EM High School,2018-05-20,\N,\N,yes
+65213,"Gafoor Education Centre, Amauli",2018-05-20,\N,\N,yes
+65214,"Kids Dreamland, Amauli",2018-05-20,\N,\N,yes
+65230,PHLC- UGN MALAD EAST MUMBAI,2018-05-20,\N,\N,yes
+65078,St. Philomena English School Bengaluru,2018-05-15,\N,\N,yes
+65245,Neev Vidyapeeth,2018-04-07,\N,\N,yes
+65293,A.G Mission Academy,2018-03-20,\N,\N,yes
+65212,"Red Apple School,Nadiad Gujrat",2018-03-07,\N,\N,yes
+65150,"Shining Star Academy, Hazaribagh",2018-03-01,\N,\N,yes
+410,Achiever Heights International School,2018-01-21,\N,\N,yes
+65152,Lotus Valley School,2018-01-21,\N,\N,yes
+60,Patidar International School,2018-01-19,\N,\N,yes
+511,My Planet play School,2018-01-13,\N,\N,yes
+65483,Corporation Public School,2017-12-17,\N,\N,yes
+430,Twinkle Star English School,2017-11-18,\N,\N,yes
+426,Jagganath University,2017-09-22,\N,\N,yes
+400,KK Blossams High School,2017-08-18,\N,\N,yes
+396,St Josephs Academy,2017-07-26,\N,\N,yes
+65287,Fun School,2017-07-22,\N,\N,yes
+7576,"Sky High Public School,Gwalior",2017-04-21,\N,\N,yes

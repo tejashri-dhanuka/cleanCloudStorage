@@ -1,0 +1,27 @@
+The MR Server is now fully working. Please follow the steps below to log in:
+
+🖥️ Login Steps:
+Press Windows + R on your keyboard
+
+In the Run dialog box, enter the following path:
+\\192.168.10.51\Dev
+
+Press Enter
+
+🔐 Credentials (Cabin-wise Access):
+Credentials are different for each cabin. Please use the correct one:
+
+🟦 Dev Cabin:
+Username: Dev
+Password: 123mrsoft
+
+🟨 Support Cabin:
+Username: support
+Password: 123mrsoft
+
+🟥 Sales Cabin:
+Username: sales
+Password: 123mrsoft
+
+📁 Result:
+After successful login, the Client folder will open and start working properly.
